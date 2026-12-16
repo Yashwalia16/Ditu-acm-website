@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DIT UNIVERSITY ACM STUDENT CHAPTER — Official 3D Experience</title>
+  <link rel="icon" type="image/png" href="assets/img/html_img_1.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="scrollProgress" aria-hidden="true"></div>
+  <canvas id="webgl-bg" aria-hidden="true"></canvas>
+
+  <!-- Loading Screen -->
+  <div id="loader" class="loader" role="status" aria-live="polite">
+    <div class="loader-inner">
+      <img src="assets/img/html_img_2.webp" alt="DITU ACM SC Logo" class="loader-logo">
+      <h1 class="loader-title">DITU ACM SC</h1>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-sub">DIT UNIVERSITY ACM STUDENT CHAPTER</p>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header id="navbar" class="navbar">
+    <div class="nav-wrap">
+      <a href="#home" class="brand">
+        <img src="assets/img/html_img_3.webp" alt="DITU ACM SC">
+        <span class="brand-text">DITU ACM SC</span>
+      </a>
+
+      <nav id="navLinks" class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About Us</a>
+        <a href="#domains">Our Domains</a>
+        <a href="#team">Team</a>
+        <a href="#events">Events</a>
+        <a href="#quiz">Tech Quiz</a>
+        <a href="#contact">Contact Us</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="menuToggle" type="button" class="menu-toggle" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Whole-Display 3D Scrollytelling Stage -->
+  <main class="scrolly-stage">
+    <!-- Redesigned Hero / Opening Page -->
+    <section id="home" class="hero-section scrolly-section">
+      <div class="hero-video-wrap" aria-hidden="true">
+        <video id="heroVideo" autoplay muted loop playsinline preload="metadata">
+          <source src="assets/hero_bg.mp4" type="video/mp4">
+        </video>
+        <div class="hero-video-overlay"></div>
+      </div>
+
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow">DITU ACM SC • STUDENT COMPUTING CHAPTER</div>
+          <h1 class="hero-title">
+            <span class="gradient-text">DITU ACM SC</span><br>
+            We Build What Comes Next.
+          </h1>
+          <p class="hero-lead">
+            A student-oriented computing collective uniting curious builders across AI, Full-Stack Engineering, Data Science, Cybersecurity, and Game Development.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#domains" class="btn btn-primary">Explore Our Domains →</a>
+            <a href="#contact" class="btn btn-ghost">Contact Us</a>
+          </div>
+
+          <div class="hero-badges">
+            <button type="button" class="hero-badge" data-hero-popup="chapter">🎓 Student-Oriented</button>
+            <button type="button" class="hero-badge" data-hero-popup="interview">📅 Co-Head Interviews • Jan 2027</button>
+            <button type="button" class="hero-badge" data-hero-popup="quiz">⚡ 1,000-Q Tech Quiz</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span>DIT UNIVERSITY ACM STUDENT CHAPTER</span>
+        <span>•</span>
+        <span>CO-HEAD INTERVIEWS JANUARY 2027</span>
+        <span>•</span>
+        <span>FRAG.EXE</span>
+        <span>•</span>
+        <span>AI / ML • FULL-STACK • DATA SCIENCE • CYBERSECURITY • GAME DEV</span>
+        <span>•</span>
+        <span>DIT UNIVERSITY ACM STUDENT CHAPTER</span>
+        <span>•</span>
+        <span>CO-HEAD INTERVIEWS JANUARY 2027</span>
+        <span>•</span>
+        <span>FRAG.EXE</span>
+        <span>•</span>
+        <span>AI / ML • FULL-STACK • DATA SCIENCE • CYBERSECURITY • GAME DEV</span>
+      </div>
+    </div>
+
+    <!-- About Us Section -->
+    <section id="about" class="scrolly-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">01 / ABOUT US</div>
+          <h2 class="section-title">Student-Oriented. Builder-Led.</h2>
+          <p class="section-sub">
+            Click any card below to inspect how DIT UNIVERSITY ACM STUDENT CHAPTER empowers students through mentorship, collaboration, and hands-on engineering.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div id="aboutStoryCard" class="card-3d" tabindex="0">
+            <h3>DIT UNIVERSITY ACM STUDENT CHAPTER</h3>
+            <p style="color: var(--text-muted); margin-top: 0.75rem;">
+              We are a student-first technical chapter dedicated to turning curiosity into real engineering capability. Alongside our ACM-W wing, we host peer-led workshops, coding relays, hackathons, and open-source sprints where every student can learn, build, and lead.
+            </p>
+            <div id="aboutLogos" class="about-logos"></div>
+          </div>
+
+          <div id="statsGrid" class="stats-grid"></div>
+        </div>
+
+        <div id="pillarsGrid" class="pillars-grid"></div>
+      </div>
+    </section>
+
+    <!-- Our Domains Section -->
+    <section id="domains" class="scrolly-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">02 / OUR DOMAINS</div>
+          <h2 class="section-title">Five Technical Domains. Endless Craft.</h2>
+          <p class="section-sub">
+            Select any domain card to open its overview, core stack, and student learning focus.
+          </p>
+        </div>
+
+        <div id="domainsGrid" class="domains-grid"></div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="scrolly-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">03 / TEAM</div>
+          <h2 class="section-title">Leadership &amp; Student Mentors</h2>
+          <p class="section-sub">
+            Spotlight on our Faculty Coordinator and Chairperson, followed by the Executive Board, Core Team, and Advisory Board of DIT UNIVERSITY ACM STUDENT CHAPTER.
+          </p>
+        </div>
+
+        <div id="heroicTeamGrid" class="heroic-team-grid"></div>
+
+        <div class="team-tabs" role="tablist" aria-label="Team Categories">
+          <button type="button" class="tab-btn active" data-team-tab="board">Executive Board</button>
+          <button type="button" class="tab-btn" data-team-tab="core">Core Team</button>
+          <button type="button" class="tab-btn" data-team-tab="advisory">Advisory Board</button>
+        </div>
+
+        <div id="teamGrid" class="team-grid"></div>
+      </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="scrolly-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">04 / EVENTS &amp; SHOWCASE</div>
+          <h2 class="section-title">Upcoming Milestones &amp; Past Highlights</h2>
+          <p class="section-sub">
+            From our upcoming January 2027 Co-Head Interviews to flagship student events like FRAG.EXE. Click any event or poster to read more.
+          </p>
+        </div>
+
+        <div id="eventsGrid" class="events-grid"></div>
+
+        <h3 style="font-family: var(--font-display); margin-bottom: 1.15rem;">Event Poster Gallery</h3>
+        <div id="postersGrid" class="posters-grid"></div>
+      </div>
+    </section>
+
+    <!-- Tech Quiz Section -->
+    <section id="quiz" class="scrolly-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">05 / TECH QUIZ</div>
+          <h2 class="section-title">1,000-Question Easy Tech Challenge</h2>
+          <p class="section-sub">
+            Learn and sharpen your fundamentals with 1,000 easy-level questions across Web Dev, Python, AI &amp; Data, Cybersecurity, and CS Fundamentals.
+          </p>
+        </div>
+
+        <div class="quiz-shell">
+          <div class="quiz-topbar">
+            <div class="quiz-stats">
+              <span id="quizBankBadge" class="quiz-stat-pill">Bank: 1,000 Questions</span>
+              <span id="quizProgress" class="quiz-stat-pill">Q 1 / 10</span>
+              <span id="quizScore" class="quiz-stat-pill">Score: 0</span>
+              <span id="quizStreak" class="quiz-stat-pill">Streak: 0</span>
+            </div>
+
+            <div class="quiz-controls">
+              <select id="quizCategory" class="quiz-select" aria-label="Filter quiz category">
+                <option value="All">All Categories</option>
+                <option value="Web Dev">Web Dev</option>
+                <option value="Python & Code">Python &amp; Code</option>
+                <option value="AI & Data">AI &amp; Data</option>
+                <option value="Cybersecurity">Cybersecurity</option>
+                <option value="CS Fundamentals">CS Fundamentals</option>
+              </select>
+              <button id="quizResetBtn" type="button" class="pill-btn">New 10-Question Round</button>
+            </div>
+          </div>
+
+          <h3 id="quizQuestion" class="quiz-question">Loading question...</h3>
+          <div id="quizOptions" class="quiz-options"></div>
+          <div id="quizFeedback" class="quiz-feedback" aria-live="polite"></div>
+          <button id="quizNextBtn" type="button" class="btn btn-primary" style="display: none;">Next Question →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="scrolly-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">06 / CONTACT US</div>
+          <h2 class="section-title">Connect With DIT UNIVERSITY ACM STUDENT CHAPTER</h2>
+          <p class="section-sub">
+            Click any contact card to view direct email, phone, and official social links directly.
+          </p>
+        </div>
+
+        <div id="contactGrid" class="contact-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>DIT UNIVERSITY ACM STUDENT CHAPTER</strong> • Student-Led Computing &amp; Innovation</p>
+    <p style="margin-top: 0.35rem;">Official Email: acmditu@gmail.com</p>
+    <p style="margin-top: 0.55rem; font-family: var(--font-mono); font-size: 0.78rem; color: var(--cyan);">
+      Universal Compatibility: iOS • Android • Windows • macOS • Linux • Chromebooks
+    </p>
+  </footer>
+
+  <!-- Universal 3D Pop-up Modal -->
+  <div id="universalModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-card">
+      <button id="modalClose" type="button" class="modal-close" aria-label="Close pop-up">×</button>
+      <img id="modalImg" class="modal-img" alt="" style="display: none;">
+      <div id="modalKicker" class="modal-kicker"></div>
+      <h2 id="modalTitle" class="modal-title"></h2>
+      <p id="modalBody" class="modal-body"></p>
+      <div id="modalMeta" class="modal-meta"></div>
+      <div id="modalActions" class="modal-actions"></div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
