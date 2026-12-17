@@ -1,72 +1,90 @@
 # DITU ACM Student Chapter Website
 
-🌐 The official website of the DITU ACM Student Chapter, developed to establish our digital presence, showcase our activities and connect with the student computing community.
+🌐 The official website of the DITU ACM Student Chapter, developed to showcase the chapter, its activities, events and technical community.
 
-🔗 **Live Website:** [ditu.acm.org](https://ditu.acm.org/)
+**Live Website:** https://ditu.acm.org/  
+**Repository:** https://github.com/Yashwalia16/Ditu-acm-website
 
 ---
 
 ## About the Project
 
-The DITU ACM Student Chapter website serves as the central online platform for our chapter. It provides information about the organization, its teams, events, projects, blogs and activities.
+The DITU ACM Student Chapter website serves as the chapter's online presence and central platform for sharing information about its initiatives, teams, events, projects and activities.
 
-The goal is to create a modern, engaging and accessible platform that represents our technical community and keeps students informed about chapter initiatives.
+The website is built using core web technologies, with a focus on creating an engaging interface and an accessible browsing experience.
+
+## Features
+
+- Modern website interface.
+- Dedicated sections for chapter information and teams.
+- Events and project showcases.
+- Blog and contact sections.
+- Interactive elements using JavaScript.
+- Video-based hero background.
+- Image and multimedia assets.
 
 ## Tech Stack
 
-| Technology | Purpose |
+| Technology | Usage |
 |---|---|
 | HTML5 | Website structure |
 | CSS3 | Styling, layouts and animations |
 | JavaScript | Interactive functionality |
 | Git | Version control |
-| GitHub | Source code and collaboration |
+| GitHub | Repository management |
 | cPanel | Hosting and deployment |
 
-## Website Sections
+## Project Structure
 
-- **Home** – Introduction to the DITU ACM Student Chapter.
-- **About** – Information about the chapter and its community.
-- **Teams** – Details about chapter teams.
-- **Events** – Technical events and activities.
-- **Projects** – Student projects and initiatives.
-- **Blogs** – Technical articles and updates.
-- **Contact Us** – Contact information.
+```text
+Ditu-acm-website/
+│
+├── assets/
+│   ├── img/
+│   └── hero_bg.mp4
+│
+├── css/
+│   └── styles.css
+│
+├── js/
+│   └── app.js
+│
+└── index.html
+```
 
 ## My Role & Responsibilities
 
 **Developer & Project Lead**
 
-- Designed and developed the website frontend using HTML, CSS and JavaScript.
-- Manage the GitHub repository and maintain the project codebase.
-- Coordinate collaborative development and review code contributions.
-- Manage code integration and updates.
+- Developed the website frontend using HTML, CSS and JavaScript.
+- Manage the GitHub repository and maintain the codebase.
+- Organize the project structure and development workflow.
 - Handle website deployment and hosting through cPanel.
+- Coordinate and review contributions as collaborative development progresses.
 
 ## Deployment
 
 The website is hosted using cPanel.
 
-Development and code updates are managed through GitHub, with changes reviewed and deployed to the live hosting environment.
+Code updates are maintained through GitHub and deployed to the live hosting environment.
 
 ## Project Status
 
-🚧 **Ongoing Development**
+🚧 Ongoing Development
 
-The website is continuously evolving, with improvements to its design, functionality and overall user experience.
+The website is continuously being improved with new features, design refinements and functionality updates.
 
 ## Future Improvements
 
-- Further UI/UX enhancements.
-- Improved responsiveness across devices.
-- Additional interactive features.
-- New sections and chapter updates.
-- Performance and accessibility improvements.
+- Further responsive design improvements.
+- Enhanced user interactions.
+- Performance optimization.
+- Additional chapter features and updates.
 
 ---
 
-### Developed for the DITU ACM Student Chapter
+### Built for the DITU ACM Student Chapter
 
 **DIT University | Dehradun, India**
 
-[Visit Live Website](https://ditu.acm.org/)
+[Visit Website](https://ditu.acm.org/) · [View Source Code](https://github.com/Yashwalia16/Ditu-acm-website)
